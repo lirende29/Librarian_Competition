@@ -6,7 +6,7 @@
 
 This repository contains the data and analysis scripts supporting the following manuscript
 
- Li, R. D., Feng, S. M., & Xu, X. Y. (2026). Fostering effective human-AI interactions How librarian-mediated AI literacy shapes instruction and undergraduate mathematical modelling. Journal of Computer Assisted Learning.
+ Li, R. D.(2026). Fostering effective human-AI interactions How librarian-mediated AI literacy shapes instruction and undergraduate mathematical modelling. Journal of Computer Assisted Learning.
 
 The study followed 60 undergraduate mathematical modelling teams (180 students) across four annual cycles (2023–2026) of an internal 72-hour mock contest at a research-intensive university. Data sources include librarian consultation logs, workshop attendance records, AI literacy surveys, AI interaction logs, verification event records, and expert-rated submission scores.
 
@@ -183,7 +183,7 @@ This repository is designed to meet the FAIR data principles (httpswww.gofair.fo
 
 When using these data or scripts, please cite
 
- Li, R. D., Feng, S. M., & Xu, X. Y. (2026). Fostering effective human-AI interactions How librarian-mediated AI literacy shapes instruction and undergraduate mathematical modelling. Journal of Computer Assisted Learning.
+ Li, R. D. (2026). Fostering effective human-AI interactions How librarian-mediated AI literacy shapes instruction and undergraduate mathematical modelling. Journal of Computer Assisted Learning.
 
 ---
 
